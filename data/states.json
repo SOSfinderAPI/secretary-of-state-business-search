@@ -1,0 +1,1036 @@
+[
+  {
+    "code": "AL",
+    "state": "Alabama",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://arc-sos.state.al.us/CGI/CORPNAME.MBR/INPUT",
+      "idName": "Entity ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://arc-sos.state.al.us/CGI/UCCNAME.MBR/INPUT",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "AK",
+    "state": "Alaska",
+    "registry": {
+      "agency": "Department of Commerce, Community, and Economic Development",
+      "url": "https://www.commerce.alaska.gov/cbp/main/search/entities",
+      "idName": "Entity number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Department of Natural Resources, Recorder's Office",
+      "url": "https://dnr.alaska.gov/ssd/recoff/Ucc/search/NameMenu",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "AZ",
+    "state": "Arizona",
+    "registry": {
+      "agency": "Arizona Corporation Commission",
+      "url": "https://arizonabusinesscenter.azcc.gov/",
+      "idName": "Entity ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://apps.azsos.gov/apps/ucc/search/",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "AR",
+    "state": "Arkansas",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://sos-corp-search.ark.org/",
+      "idName": "Filing number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://bcs.sos.arkansas.gov/search/ucc",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "CA",
+    "state": "California",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://bizfileonline.sos.ca.gov/search/business",
+      "idName": "Entity number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://bizfileonline.sos.ca.gov/search/ucc",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "CO",
+    "state": "Colorado",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://www.coloradosos.gov/biz/BusinessEntityCriteriaExt.do",
+      "idName": "Entity ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://www.coloradosos.gov/ucc/pages/search/standardSearch.xhtml",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "CT",
+    "state": "Connecticut",
+    "registry": {
+      "agency": "Secretary of the State",
+      "url": "https://service.ct.gov/business/s/onlinebusinesssearch",
+      "idName": "Business ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of the State",
+      "url": "https://service.ct.gov/business/s/onlineenquiry?language=en_US",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "DE",
+    "state": "Delaware",
+    "registry": {
+      "agency": "Department of State, Division of Corporations",
+      "url": "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx",
+      "idName": "File number",
+      "note": "The free search shows name, file number, formation date and registered agent. Status costs $10."
+    },
+    "ucc": {
+      "office": "Department of State, Division of Corporations",
+      "url": "https://corp.delaware.gov/uccsearch/",
+      "free": "no",
+      "searchBy": [
+        "debtor"
+      ],
+      "note": "Searches go through private Delaware Authorized UCC Searchers, who set their own prices."
+    }
+  },
+  {
+    "code": "DC",
+    "state": "District of Columbia",
+    "registry": {
+      "agency": "Department of Licensing and Consumer Protection",
+      "url": "https://corponline.dlcp.dc.gov/",
+      "idName": "Business ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Office of Tax and Revenue, Recorder of Deeds",
+      "url": "https://washington.dc.publicsearch.us/",
+      "free": "account",
+      "searchBy": [
+        "party name",
+        "document number"
+      ],
+      "note": "Free to search after registering. It covers all recorded documents, not just UCC filings."
+    }
+  },
+  {
+    "code": "FL",
+    "state": "Florida",
+    "registry": {
+      "agency": "Department of State, Division of Corporations (Sunbiz)",
+      "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/ByName",
+      "idName": "Document number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Florida Secured Transaction Registry (run for the Department of State)",
+      "url": "https://floridaucc.com/search",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "GA",
+    "state": "Georgia",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://ecorp.sos.ga.gov/BusinessSearch",
+      "idName": "Control number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Superior Court clerks; statewide index by the GSCCCA",
+      "url": "https://search.gsccca.org/UCC_Search/search.asp?searchtype=Article9",
+      "free": "no",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": "Needs a paid GSCCCA account, from $14.95 a month."
+    }
+  },
+  {
+    "code": "HI",
+    "state": "Hawaii",
+    "registry": {
+      "agency": "Department of Commerce and Consumer Affairs",
+      "url": "https://hbe.dcca.hawaii.gov/",
+      "idName": "File number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Department of Land and Natural Resources, Bureau of Conveyances",
+      "url": "https://bocdataext.hi.wcicloud.com/",
+      "free": "account",
+      "searchBy": [
+        "party name",
+        "document number"
+      ],
+      "note": "Free to search after registering. UCC filings are mixed in with land records."
+    }
+  },
+  {
+    "code": "ID",
+    "state": "Idaho",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://sosbiz.idaho.gov/search/business",
+      "idName": "Control ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://sosbiz.idaho.gov/search/ucc",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "IL",
+    "state": "Illinois",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://apps.ilsos.gov/businessentitysearch/",
+      "idName": "File number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://apps.ilsos.gov/uccsearch/",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "IN",
+    "state": "Indiana",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://bsd.sos.in.gov/publicbusinesssearch",
+      "idName": "Business ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://inbiz.in.gov/ucc-browse",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "IA",
+    "state": "Iowa",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://sos.iowa.gov/search/business/search.aspx",
+      "idName": "Business number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://filings.sos.iowa.gov/UCCSearch/UCC",
+      "free": "yes",
+      "searchBy": [
+        "debtor"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "KS",
+    "state": "Kansas",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://www.sos.ks.gov/eforms/BusinessEntity/Search.aspx",
+      "idName": "Business entity ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://mykansas.ks.gov/ucc/",
+      "free": "no",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": "$10 per debtor name, with an account."
+    }
+  },
+  {
+    "code": "KY",
+    "state": "Kentucky",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://sosbes.sos.ky.gov/BusSearchNProfile/search.aspx",
+      "idName": "Organization number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://web.sos.ky.gov/ftucc/search.aspx",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "LA",
+    "state": "Louisiana",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://coraweb.sos.la.gov/commercialsearch/commercialsearch.aspx",
+      "idName": "Charter number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Parish Clerks of Court; statewide index by the Secretary of State",
+      "url": "https://uccweb.sos.la.gov/DirectAccess/DirectAccessLogin.aspx",
+      "free": "no",
+      "searchBy": [
+        "debtor"
+      ],
+      "note": "Certified search through a parish clerk: $30 per debtor name."
+    }
+  },
+  {
+    "code": "ME",
+    "state": "Maine",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://apps3.web.maine.gov/nei-sos-icrs/ICRS?MainPage=x",
+      "idName": "Charter number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://apps1.web.maine.gov/cgi-bin/online/ucc/index.pl",
+      "free": "limited",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": "The free search only lists name variations. Official search: $12."
+    }
+  },
+  {
+    "code": "MD",
+    "state": "Maryland",
+    "registry": {
+      "agency": "State Department of Assessments and Taxation",
+      "url": "https://egov.maryland.gov/BusinessExpress/EntitySearch",
+      "idName": "Department ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "State Department of Assessments and Taxation",
+      "url": "https://ucc.egov.maryland.gov/UCCFiling/UCCMainPage.aspx",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "MA",
+    "state": "Massachusetts",
+    "registry": {
+      "agency": "Secretary of the Commonwealth",
+      "url": "https://corp.sec.state.ma.us/CorpWeb/CorpSearch/CorpSearch.aspx",
+      "idName": "Entity ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of the Commonwealth",
+      "url": "https://corp.sec.state.ma.us/CorpWeb/UCCSearch/UCCSearch.aspx",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "MI",
+    "state": "Michigan",
+    "registry": {
+      "agency": "Department of Licensing and Regulatory Affairs (LARA)",
+      "url": "https://mibusinessregistry.lara.state.mi.us/search/business",
+      "idName": "ID number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Department of State",
+      "url": "https://ucc.michigan.gov/ucc-search",
+      "free": "limited",
+      "searchBy": [
+        "debtor"
+      ],
+      "note": "The free search shows file number, type, dates and status. Official search: $6 per name."
+    }
+  },
+  {
+    "code": "MN",
+    "state": "Minnesota",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://mblsportal.sos.mn.gov/Business/Search",
+      "idName": "File number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://mblsportal.sos.mn.gov/Secured/SearchUCC",
+      "free": "limited",
+      "searchBy": [
+        "file number"
+      ],
+      "note": "Free by file number only. Debtor name look-ups are sold in packs, $250 for 25 names."
+    }
+  },
+  {
+    "code": "MS",
+    "state": "Mississippi",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://corp.sos.ms.gov/corp/portal/c/page/corpBusinessIdSearch/portal.aspx",
+      "idName": "Business ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://busops.sos.ms.gov/OnlineUCCSearch/PublicOnlineUccSearch",
+      "free": "limited",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": "The free search shows the parties and history. Viewing documents needs a subscription."
+    }
+  },
+  {
+    "code": "MO",
+    "state": "Missouri",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://bsd.sos.mo.gov/BusinessEntity/BESearch.aspx",
+      "idName": "Charter number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://bsd.sos.mo.gov/",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "MT",
+    "state": "Montana",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://biz.sosmt.gov/search/business",
+      "idName": "Filing number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://biz.sosmt.gov/search/ucc",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "NE",
+    "state": "Nebraska",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://www.nebraska.gov/sos/corp/corpsearch.cgi",
+      "idName": "Account number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://business.nebraska.gov/search/ucc",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "NV",
+    "state": "Nevada",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://esos.nv.gov/EntitySearch/OnlineEntitySearch",
+      "idName": "NV Business ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://orion.nv.gov/portal/public/",
+      "free": "no",
+      "searchBy": [
+        "debtor"
+      ],
+      "note": "Information request: $30 online."
+    }
+  },
+  {
+    "code": "NH",
+    "state": "New Hampshire",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://quickstart.sos.nh.gov/online/BusinessInquire",
+      "idName": "Business ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://quickstart.sos.nh.gov/online/Account/LoginPage?LoginType=FileUCCForms",
+      "free": "no",
+      "searchBy": [
+        "debtor"
+      ],
+      "note": "Search request: from $10, with an account."
+    }
+  },
+  {
+    "code": "NJ",
+    "state": "New Jersey",
+    "registry": {
+      "agency": "Department of the Treasury, Division of Revenue and Enterprise Services",
+      "url": "https://www.njportal.com/DOR/BusinessNameSearch/",
+      "idName": "Entity ID",
+      "note": "The free search shows name, ID, city, type and date. Status reports are paid."
+    },
+    "ucc": {
+      "office": "Department of the Treasury, Division of Revenue and Enterprise Services",
+      "url": "https://www.njportal.com/UCC/Search/NonCertifiedSearch.aspx",
+      "free": "limited",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": "The free list has no secured party or collateral. A status report is $5 plus $1 a page."
+    }
+  },
+  {
+    "code": "NM",
+    "state": "New Mexico",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://enterprise.sos.nm.gov/search/business",
+      "idName": "Business ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://enterprise.sos.nm.gov/search/ucc",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "NY",
+    "state": "New York",
+    "registry": {
+      "agency": "Department of State, Division of Corporations",
+      "url": "https://apps.dos.ny.gov/publicInquiry/",
+      "idName": "DOS ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Department of State",
+      "url": "https://ucc-efiling.dos.ny.gov/",
+      "free": "yes",
+      "searchBy": [
+        "debtor"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "NC",
+    "state": "North Carolina",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://www.sosnc.gov/online_services/search/by_title/_Business_Registration",
+      "idName": "SOSID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://www.sosnc.gov/online_services/search/by_title/search_uniform_commercial_code",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "ND",
+    "state": "North Dakota",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://firststop.sos.nd.gov/search/business",
+      "idName": "Control ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://cis.sos.nd.gov/UCCPublicSearch",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "OH",
+    "state": "Ohio",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://businesssearch.ohiosos.gov/",
+      "idName": "Entity number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://ucc.ohiosos.gov/search",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "OK",
+    "state": "Oklahoma",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://www.sos.ok.gov/corp/corpInquiryFind.aspx",
+      "idName": "Filing number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Oklahoma County Clerk",
+      "url": "https://www.okcc.online/",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "OR",
+    "state": "Oregon",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.login",
+      "idName": "Registry number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://secure.sos.state.or.us/ucc/searchHome.action",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "PA",
+    "state": "Pennsylvania",
+    "registry": {
+      "agency": "Department of State",
+      "url": "https://file.dos.pa.gov/search/business",
+      "idName": "Entity number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Department of State",
+      "url": "https://file.dos.pa.gov/search/ucc",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "RI",
+    "state": "Rhode Island",
+    "registry": {
+      "agency": "Department of State",
+      "url": "https://business.sos.ri.gov/CorpWeb/CorpSearch/CorpSearch.aspx",
+      "idName": "Entity ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Department of State",
+      "url": "https://business.sos.ri.gov/CorpWeb/UccSearch/UccSearch.aspx",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "SC",
+    "state": "South Carolina",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/Search",
+      "idName": "Profile ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://ucconline.sc.gov/UCCFiling/UCCMainPage.aspx",
+      "free": "limited",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": "The free search shows names, file numbers and dates. Copies are $1 a page."
+    }
+  },
+  {
+    "code": "SD",
+    "state": "South Dakota",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://sosenterprise.sd.gov/BusinessServices/Business/FilingSearch.aspx",
+      "idName": "Business ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://sosenterprise.sd.gov/UCC/Account/Login.aspx",
+      "free": "no",
+      "searchBy": [
+        "debtor"
+      ],
+      "note": "Subscription only: from $300 a year."
+    }
+  },
+  {
+    "code": "TN",
+    "state": "Tennessee",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://tncab.tnsos.gov/business-entity-search",
+      "idName": "Control number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://tncab.tnsos.gov/ucc-debtor-search",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "TX",
+    "state": "Texas",
+    "registry": {
+      "agency": "Comptroller of Public Accounts",
+      "url": "https://comptroller.texas.gov/taxes/franchise/account-status/search",
+      "idName": "Taxpayer number",
+      "note": "Free, from the Comptroller. The Secretary of State's own SOSDirect charges $1 per search."
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://texas-sos.appiancloud.us/suite/sites/home-page",
+      "free": "no",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": "$1 per search, charged even when nothing is found."
+    }
+  },
+  {
+    "code": "UT",
+    "state": "Utah",
+    "registry": {
+      "agency": "Department of Commerce, Division of Corporations",
+      "url": "https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch",
+      "idName": "Entity number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Department of Commerce, Division of Corporations",
+      "url": "https://ucc.utah.gov/",
+      "free": "unclear",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": "Needs an account. We found no published price for an uncertified search."
+    }
+  },
+  {
+    "code": "VT",
+    "state": "Vermont",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://bizfilings.vermont.gov/online/BusinessInquire/",
+      "idName": "Business ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://bizfilings.vermont.gov/uccsearch",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "VA",
+    "state": "Virginia",
+    "registry": {
+      "agency": "State Corporation Commission",
+      "url": "https://cis.scc.virginia.gov/EntitySearch/Index",
+      "idName": "Entity ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "State Corporation Commission",
+      "url": "https://cis.scc.virginia.gov/",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "WA",
+    "state": "Washington",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://ccfs.sos.wa.gov/",
+      "idName": "UBI number",
+      "note": null
+    },
+    "ucc": {
+      "office": "Department of Licensing",
+      "url": "https://fortress.wa.gov/dol/ucc/search.aspx",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "WV",
+    "state": "West Virginia",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://apps.sos.wv.gov/business/corporations/",
+      "idName": "Org ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://apps.wv.gov/SOS/UCC/Search",
+      "free": "limited",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": "Free to browse names and filings. Copies are sold per filing."
+    }
+  },
+  {
+    "code": "WI",
+    "state": "Wisconsin",
+    "registry": {
+      "agency": "Department of Financial Institutions",
+      "url": "https://apps.dfi.wi.gov/apps/corpsearch/search.aspx",
+      "idName": "Entity ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Department of Financial Institutions",
+      "url": "https://wims.dfi.wi.gov/uccsearch",
+      "free": "yes",
+      "searchBy": [
+        "debtor",
+        "secured party",
+        "file number"
+      ],
+      "note": null
+    }
+  },
+  {
+    "code": "WY",
+    "state": "Wyoming",
+    "registry": {
+      "agency": "Secretary of State",
+      "url": "https://wyobiz.wyo.gov/Business/FilingSearch.aspx",
+      "idName": "Filing ID",
+      "note": null
+    },
+    "ucc": {
+      "office": "Secretary of State",
+      "url": "https://ucc.wyo.gov/Account/Login.aspx",
+      "free": "no",
+      "searchBy": [
+        "debtor",
+        "file number"
+      ],
+      "note": "Subscription only: $300 a year plus a deposit. Paper search: $10 per debtor."
+    }
+  }
+]
